@@ -52,7 +52,7 @@ public class BinavigabiliteTests
         // nantes.Joueurs.Add(lafont);   // Décommentez : erreur CS1061 (IReadOnlyList n'a pas de Add).
 
         int total = 0;
-        foreach (Joueur joueur in nantes.Joueurs)
+        foreach (Joueur joueur in nantes.Joueurs)//Q6
         {
             total = total + joueur.Numero;
         }
