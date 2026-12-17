@@ -34,7 +34,7 @@ public class Equipe
 
     // On donne la liste sous la forme IReadOnlyList : on peut la lire et la parcourir, pas y ajouter.
     // Kahoot Q8 — nantes.Joueurs.Add(…) ne compile pas (CS1061) : IReadOnlyList n'a pas de Add.
-    public IReadOnlyList<Joueur> Joueurs { get { return _joueurs; } }
+    public IReadOnlyList<Joueur> Joueurs { get { return _joueurs; } }//Q8
 
     // Règle métier : deux joueurs d'une même équipe n'ont pas le même numéro.
     // internal : seul le projet Foot.Domaine peut l'appeler.
