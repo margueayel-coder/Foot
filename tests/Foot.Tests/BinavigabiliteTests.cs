@@ -10,7 +10,7 @@ public class BinavigabiliteTests
     [Fact]
     public void Un_joueur_connait_son_equipe()
     {
-        var nantes = new Equipe("FC Nantes", "Le jeu à la nantaise");
+        var nantes = new Equipe("FC Nantes", "Le jeu à la nantaise");//Q1
 
         var lafont = new Joueur("Lafont", 1, nantes);
 
