@@ -10,7 +10,7 @@ public class Joueur
     // readonly : la valeur est donnée une seule fois, dans le constructeur (un joueur ne change pas d'équipe).
     // Kahoot Q12 — _equipe est readonly : sa valeur est donnée seulement dans le constructeur.
     // Kahoot Q19 — un seul champ Equipe (et pas une liste) : un joueur appartient à exactement une équipe.
-    private readonly string _nom;
+    private readonly string _nom;//Q19
     private readonly int _numero;
     private readonly Equipe _equipe;//Q12
 
