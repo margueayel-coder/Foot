@@ -23,7 +23,7 @@ public class Joueur
         // Kahoot Q16 — numéro hors de 1 à 99 : ArgumentOutOfRangeException.
         if (numero < NumeroMin || numero > NumeroMax)
         {
-            throw new ArgumentOutOfRangeException(nameof(numero), numero,//Q10
+            throw new ArgumentOutOfRangeException(nameof(numero), numero,//Q10//Q16
                 $"Le numéro d'un joueur est compris entre {NumeroMin} et {NumeroMax}.");
         }
 
