@@ -11,7 +11,7 @@ public class ConstructeurTests
     {
         var equipe = new Equipe();
 
-        Assert.Equal("Sans nom", equipe.Nom);
+        Assert.Equal("Sans nom", equipe.Nom);//Q3
     }
 
     [Fact]
