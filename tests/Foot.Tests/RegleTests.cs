@@ -12,7 +12,7 @@ public class RegleTests
         var nantes = new Equipe("FC Nantes", "Le jeu à la nantaise");
         new Joueur("Mohamed", 10, nantes);
 
-        Assert.Throws<InvalidOperationException>(() => new Joueur("Imposteur", 10, nantes));
+        Assert.Throws<InvalidOperationException>(() => new Joueur("Imposteur", 10, nantes));//Q9
     }
 
     // Kahoot Q16 — un numéro hors de 1 à 99 : ArgumentOutOfRangeException.
